@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vintage Restaurant — Artisan bakery & café with handcrafted pastries, breads, and seasonal specialties." />
+  <title>Vintage Restaurant — Artisan Bakery & Café</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥐</text></svg>" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">Vintage <span>Restaurant</span></div>
+    <ul class="nav-links">
+      <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+      <li><a href="#" class="nav-link" data-page="menu">Menu</a></li>
+      <li><a href="#" class="nav-link" data-page="about">About</a></li>
+      <li><a href="#" class="nav-link" data-page="gallery">Gallery</a></li>
+      <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#" class="nav-link" data-page="home">Home</a>
+    <a href="#" class="nav-link" data-page="menu">Menu</a>
+    <a href="#" class="nav-link" data-page="about">About</a>
+    <a href="#" class="nav-link" data-page="gallery">Gallery</a>
+    <a href="#" class="nav-link" data-page="contact">Contact</a>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       PAGE 1 — HOME
+  ══════════════════════════════════════════ -->
+  <section id="home" class="page active">
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Est. 1987 · Handcrafted with Love</p>
+        <h1>Where Every Bite<br>Tells a <em>Story</em></h1>
+        <p class="hero-sub">Artisan breads, seasonal pastries & single-origin coffee — baked fresh every morning in the heart of the neighbourhood.</p>
+        <div class="btn-group">
+          <a href="#" class="btn btn-primary nav-link" data-page="menu">Explore Menu</a>
+          <a href="#" class="btn btn-outline nav-link" data-page="contact">Reserve a Table</a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+
+    <!-- Feature strip -->
+    <div class="feature-strip reveal">
+      <div class="feature">
+        <div class="feature-icon">🌾</div>
+        <h3>Artisan Breads</h3>
+        <p>Long-fermented sourdoughs and ancient-grain loaves, stone-baked to golden perfection.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">☕</div>
+        <h3>Single-Origin Coffee</h3>
+        <p>Ethically sourced beans, roasted in-house and brewed by our passionate baristas.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🌿</div>
+        <h3>Seasonal Ingredients</h3>
+        <p>We partner with local farms to bring you the freshest produce, every day of the year.</p>
+      </div>
+    </div>
+
+    <!-- About teaser -->
+    <div class="about-teaser reveal">
+      <div class="about-teaser-img"></div>
+      <div class="about-teaser-text">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">A Family Recipe, Three Generations in the Making</h2>
+        <p class="section-body">What began as grandmother Elena's weekend ritual — rising at dawn to bake bread for the family — has grown into a beloved neighbourhood institution. Every recipe carries the warmth of that original kitchen, updated thoughtfully with modern craft and respect for the ingredient.</p>
+        <a href="#" class="btn-dark nav-link" data-page="about">Read Our Story</a>
+      </div>
+    </div>
+
+    <!-- Specialties -->
+    <div class="specialties">
+      <p class="section-eyebrow">Daily Favourites</p>
+      <h2 class="section-title">Our Signature Creations</h2>
+      <div class="specials-grid">
+        <div class="special-card reveal">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80" alt="Sourdough loaf" loading="lazy" />
+          <div class="special-card-body">
+            <h4>Heritage Sourdough</h4>
+            <p>72-hour cold-fermented with a 100-year-old starter. Crackling crust, tender crumb.</p>
+            <span class="price-tag">$8.50</span>
+          </div>
+        </div>
+        <div class="special-card reveal">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&q=80" alt="Croissants" loading="lazy" />
+          <div class="special-card-body">
+            <h4>Butter Croissant</h4>
+            <p>27 layers of French AOP butter and premium stone-milled flour, baked sunrise-fresh.</p>
+            <span class="price-tag">$4.50</span>
+          </div>
+        </div>
+        <div class="special-card reveal">
+          <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=600&q=80" alt="Layer cake" loading="lazy" />
+          <div class="special-card-body">
+            <h4>Seasonal Layer Cake</h4>
+            <p>Rotating with the market's finest: from strawberry rosewater to salted caramel apple.</p>
+            <span class="price-tag">$9.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonial -->
+    <div class="testimonial-band reveal">
+      <blockquote>"Walking into Vintage is like stepping into a warm memory — the smell alone is worth the journey. The croissants have ruined me for everywhere else."</blockquote>
+      <p class="testimonial-author">— Margot L., The Local Table Magazine</p>
+    </div>
+
+    <footer>
+      <div class="footer-logo">Vintage Restaurant</div>
+      <div class="footer-divider"></div>
+      <div class="footer-links">
+        <a href="#" class="nav-link" data-page="home">Home</a>
+        <a href="#" class="nav-link" data-page="menu">Menu</a>
+        <a href="#" class="nav-link" data-page="about">About</a>
+        <a href="#" class="nav-link" data-page="gallery">Gallery</a>
+        <a href="#" class="nav-link" data-page="contact">Contact</a>
+      </div>
+      <p>&copy; 2026 Vintage Restaurant. All rights reserved.</p>
+    </footer>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       PAGE 2 — MENU
+  ══════════════════════════════════════════ -->
+  <section id="menu" class="page">
+    <div class="page-hero">
+      <p class="section-eyebrow">Handcrafted Daily</p>
+      <h1>Our <em>Menu</em></h1>
+      <div class="ornament"><div class="ornament-dot"></div></div>
+      <p>Baked fresh each morning. Seasonal changes welcomed.</p>
+    </div>
+
+    <div class="menu-section">
+
+      <!-- Breads -->
+      <div class="menu-category reveal">
+        <div class="menu-category-header">
+          <h2>🍞 Breads</h2>
+          <div class="menu-divider"></div>
+        </div>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Heritage Sourdough</h4><p>72-hour cold-fermented, whole wheat & rye blend</p></div>
+            <span class="menu-item-price">$8.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Rosemary Focaccia</h4><p>Sea salt, garden rosemary, Sicilian olive oil</p></div>
+            <span class="menu-item-price">$6.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Spelt Boule</h4><p>Ancient grain, mild nuttiness, open crumb</p></div>
+            <span class="menu-item-price">$9.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Seeded Baguette</h4><p>Sesame, poppy & flaxseed on a crisp French baton</p></div>
+            <span class="menu-item-price">$4.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Brioche Loaf</h4><p>Enriched dough, pillowy soft, golden egg wash</p></div>
+            <span class="menu-item-price">$7.50</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pastries -->
+      <div class="menu-category reveal">
+        <div class="menu-category-header">
+          <h2>🥐 Pastries</h2>
+          <div class="menu-divider"></div>
+        </div>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Butter Croissant</h4><p>AOP French butter, 27 laminated layers</p></div>
+            <span class="menu-item-price">$4.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Pain au Chocolat</h4><p>Valrhona 64% dark chocolate batons, twice-baked</p></div>
+            <span class="menu-item-price">$5.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Cardamom Morning Bun</h4><p>Orange zest, turbinado sugar, cinnamon-cardamom swirl</p></div>
+            <span class="menu-item-price">$5.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Kouign-Amann</h4><p>Caramelised Breton cake, flaky & buttery</p></div>
+            <span class="menu-item-price">$5.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Seasonal Danish</h4><p>Rotating fruit: today's offering at the counter</p></div>
+            <span class="menu-item-price">$5.00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cakes -->
+      <div class="menu-category reveal">
+        <div class="menu-category-header">
+          <h2>🎂 Cakes & Tarts</h2>
+          <div class="menu-divider"></div>
+        </div>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Seasonal Layer Cake (slice)</h4><p>Changes weekly — ask today's flavour</p></div>
+            <span class="menu-item-price">$9.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Lemon Verbena Tart</h4><p>Crisp pâte sucrée, bright curd, Italian meringue</p></div>
+            <span class="menu-item-price">$7.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Chocolate Olive Oil Cake</h4><p>Dark, moist, gluten-free, sea salt flake finish</p></div>
+            <span class="menu-item-price">$8.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Basque Burnt Cheesecake</h4><p>Creamy centre, caramelised top, served at room temp</p></div>
+            <span class="menu-item-price">$8.50</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu-category reveal">
+        <div class="menu-category-header">
+          <h2>☕ Drinks</h2>
+          <div class="menu-divider"></div>
+        </div>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Espresso / Double</h4><p>Single-origin Ethiopian Yirgacheffe, washed</p></div>
+            <span class="menu-item-price">$3.50 / $4.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Flat White</h4><p>Two ristretto shots, silky steamed whole milk</p></div>
+            <span class="menu-item-price">$5.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Oat Latte</h4><p>House-made oat milk, seasonal syrup optional</p></div>
+            <span class="menu-item-price">$5.50</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Spiced Chai</h4><p>In-house masala blend, steamed milk, honey</p></div>
+            <span class="menu-item-price">$5.00</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Fresh Lemonade</h4><p>Pressed daily, lavender or classic options</p></div>
+            <span class="menu-item-price">$4.50</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /menu-section -->
+
+    <footer>
+      <div class="footer-logo">Vintage Restaurant</div>
+      <div class="footer-divider"></div>
+      <div class="footer-links">
+        <a href="#" class="nav-link" data-page="home">Home</a>
+        <a href="#" class="nav-link" data-page="menu">Menu</a>
+        <a href="#" class="nav-link" data-page="about">About</a>
+        <a href="#" class="nav-link" data-page="gallery">Gallery</a>
+        <a href="#" class="nav-link" data-page="contact">Contact</a>
+      </div>
+      <p>&copy; 2026 Vintage Restaurant. All rights reserved.</p>
+    </footer>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       PAGE 3 — ABOUT
+  ══════════════════════════════════════════ -->
+  <section id="about" class="page">
+    <div class="about-hero">
+      <div class="about-hero-bg"></div>
+      <div class="about-hero-overlay"></div>
+      <div class="about-hero-title">
+        <p class="section-eyebrow" style="color:var(--caramel)">Est. 1987</p>
+        <h1>Baked with <em>Tradition</em>,<br>Served with Heart</h1>
+      </div>
+    </div>
+
+    <div class="about-body">
+      <div class="about-grid">
+        <!-- Sticky image -->
+        <div class="about-sticky">
+          <div class="about-img-stack reveal">
+            <img class="about-img-main"
+              src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=800&q=80"
+              alt="Baker at work" loading="lazy" />
+            <img class="about-img-accent"
+              src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=500&q=80"
+              alt="Fresh pastries" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="about-text">
+          <h2 class="reveal">The Beginning</h2>
+          <p class="reveal">In 1987, Elena Marchetti — a first-generation Italian immigrant — converted a narrow shopfront on Maple Street into a bakery. She rose at 3am every day, shaped loaves by hand, and slid them into a single wood-fired oven brought over from Umbria in crates.</p>
+          <p class="reveal">Word spread quickly. Neighbours would queue before sunrise. The smell of caramelising crusts drifted three blocks in every direction. Within a year, Elena's bakery had become the unofficial heart of the neighbourhood.</p>
+
+          <h2 class="reveal">Second Generation</h2>
+          <p class="reveal">Elena's daughter, Rosa, trained at the École Nationale Supérieure de la Pâtisserie in Lyon before returning to take the helm in 2005. Rosa expanded the pastry programme, introduced single-origin coffee, and preserved every one of her mother's original bread recipes.</p>
+          <p class="reveal">It was Rosa who named the place "Vintage" — a word that means both age and quality, the idea that something crafted with time and care only improves.</p>
+
+          <h2 class="reveal">Today</h2>
+          <p class="reveal">Now led by Rosa and her son Marco, Vintage employs a team of twelve bakers, pastry chefs, and baristas. We bake over 400 loaves daily, partner with five local farms, and compost 98% of our food waste.</p>
+          <p class="reveal">The wood-fired oven — now lovingly restored — still fires every morning. Some things should never change.</p>
+
+          <!-- Team -->
+          <div class="team-grid reveal">
+            <div class="team-card">
+              <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=400&q=80" alt="Rosa Marchetti" loading="lazy" />
+              <h4>Rosa Marchetti</h4>
+              <span>Head Baker & Owner</span>
+            </div>
+            <div class="team-card">
+              <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=400&q=80" alt="Marco Marchetti" loading="lazy" />
+              <h4>Marco Marchetti</h4>
+              <span>Pastry Chef & Co-Owner</span>
+            </div>
+            <div class="team-card">
+              <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&q=80" alt="Isabelle Chen" loading="lazy" />
+              <h4>Isabelle Chen</h4>
+              <span>Head Barista</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-logo">Vintage Restaurant</div>
+      <div class="footer-divider"></div>
+      <div class="footer-links">
+        <a href="#" class="nav-link" data-page="home">Home</a>
+        <a href="#" class="nav-link" data-page="menu">Menu</a>
+        <a href="#" class="nav-link" data-page="about">About</a>
+        <a href="#" class="nav-link" data-page="gallery">Gallery</a>
+        <a href="#" class="nav-link" data-page="contact">Contact</a>
+      </div>
+      <p>&copy; 2026 Vintage Restaurant. All rights reserved.</p>
+    </footer>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       PAGE 4 — GALLERY
+  ══════════════════════════════════════════ -->
+  <section id="gallery" class="page">
+    <div class="gallery-section">
+      <div class="gallery-header">
+        <p class="section-eyebrow">Behind the Counter</p>
+        <h1 class="section-title">A Glimpse of <em style="color:var(--rust)">Our World</em></h1>
+        <div class="ornament"><div class="ornament-dot"></div></div>
+        <p style="color:var(--mocha);font-size:1rem">Click any image to enlarge</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item wide" data-label="Morning Bake">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1000&q=80" alt="Morning bake" loading="lazy" />
+          <div class="gallery-overlay"><span>Morning Bake</span></div>
+        </div>
+        <div class="gallery-item tall" data-label="Sourdough">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&q=80" alt="Sourdough" loading="lazy" />
+          <div class="gallery-overlay"><span>Sourdough</span></div>
+        </div>
+        <div class="gallery-item" data-label="Pastry Counter">
+          <img src="https://images.unsplash.com/photo-1599785209707-a456fc1337bb?w=600&q=80" alt="Pastry counter" loading="lazy" />
+          <div class="gallery-overlay"><span>Pastry Counter</span></div>
+        </div>
+        <div class="gallery-item" data-label="Croissants">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&q=80" alt="Croissants" loading="lazy" />
+          <div class="gallery-overlay"><span>Croissants</span></div>
+        </div>
+        <div class="gallery-item" data-label="Coffee Art">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&q=80" alt="Coffee art" loading="lazy" />
+          <div class="gallery-overlay"><span>Coffee Art</span></div>
+        </div>
+        <div class="gallery-item wide" data-label="The Kitchen">
+          <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=1000&q=80" alt="Kitchen" loading="lazy" />
+          <div class="gallery-overlay"><span>The Kitchen</span></div>
+        </div>
+        <div class="gallery-item" data-label="Layer Cake">
+          <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=600&q=80" alt="Layer cake" loading="lazy" />
+          <div class="gallery-overlay"><span>Layer Cake</span></div>
+        </div>
+        <div class="gallery-item tall" data-label="Bread Shapes">
+          <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc7b?w=700&q=80" alt="Bread shapes" loading="lazy" />
+          <div class="gallery-overlay"><span>Bread Shapes</span></div>
+        </div>
+        <div class="gallery-item" data-label="Tarts">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600&q=80" alt="Tarts" loading="lazy" />
+          <div class="gallery-overlay"><span>Seasonal Tarts</span></div>
+        </div>
+        <div class="gallery-item" data-label="Café Interior">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&q=80" alt="Café interior" loading="lazy" />
+          <div class="gallery-overlay"><span>Café Interior</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">&times;</button>
+      <img src="" alt="" id="lightboxImg" />
+    </div>
+
+    <footer>
+      <div class="footer-logo">Vintage Restaurant</div>
+      <div class="footer-divider"></div>
+      <div class="footer-links">
+        <a href="#" class="nav-link" data-page="home">Home</a>
+        <a href="#" class="nav-link" data-page="menu">Menu</a>
+        <a href="#" class="nav-link" data-page="about">About</a>
+        <a href="#" class="nav-link" data-page="gallery">Gallery</a>
+        <a href="#" class="nav-link" data-page="contact">Contact</a>
+      </div>
+      <p>&copy; 2026 Vintage Restaurant. All rights reserved.</p>
+    </footer>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       PAGE 5 — CONTACT
+  ══════════════════════════════════════════ -->
+  <section id="contact" class="page">
+    <div class="contact-section">
+      <div class="contact-header">
+        <p class="section-eyebrow">Come Find Us</p>
+        <h1 class="section-title">Get in <em style="font-style:italic;color:var(--rust)">Touch</em></h1>
+        <div class="ornament"><div class="ornament-dot"></div></div>
+        <p style="color:var(--mocha)">We'd love to hear from you. Reservations, wholesale enquiries, or simply a hello.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Info side -->
+        <div class="contact-info reveal">
+          <h3>Find Us</h3>
+          <div class="info-row">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p>42 Maple Street<br>Brooklyn, NY 11201</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p>(718) 555-0194</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p>hello@vintagerestaurant.com</p>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">📸</div>
+            <div>
+              <strong>Instagram</strong>
+              <p>@vintage_bakery_bk</p>
+            </div>
+          </div>
+
+          <h3 style="margin-top:2rem">Opening Hours</h3>
+          <table class="hours-table">
+            <tr><td>Monday – Friday</td><td>7:00am – 6:00pm</td></tr>
+            <tr><td>Saturday</td><td>7:00am – 7:00pm</td></tr>
+            <tr><td>Sunday</td><td>8:00am – 4:00pm</td></tr>
+            <tr><td>Public Holidays</td><td>9:00am – 3:00pm</td></tr>
+          </table>
+        </div>
+
+        <!-- Form side -->
+        <div class="contact-form reveal">
+          <h3>Send a Message</h3>
+          <div id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" placeholder="Elena" />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" placeholder="Marchetti" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="hello@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject">
+                <option value="">— Select a reason —</option>
+                <option>Table Reservation</option>
+                <option>Wholesale / Wholesale Enquiry</option>
+                <option>Private Event</option>
+                <option>Custom Cake Order</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Tell us how we can help…"></textarea>
+            </div>
+            <button class="btn-submit" id="submitBtn">Send Message</button>
+            <div class="form-success" id="formSuccess">
+              ✓ Thank you! We'll be in touch within 24 hours.
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /contact-grid -->
+
+      <!-- Map placeholder -->
+      <div class="map-placeholder">
+        <span class="map-pin">📍</span>
+        <span>42 Maple Street, Brooklyn, NY 11201</span>
+      </div>
+
+    </div><!-- /contact-section -->
+
+    <footer>
+      <div class="footer-logo">Vintage Restaurant</div>
+      <div class="footer-divider"></div>
+      <div class="footer-links">
+        <a href="#" class="nav-link" data-page="home">Home</a>
+        <a href="#" class="nav-link" data-page="menu">Menu</a>
+        <a href="#" class="nav-link" data-page="about">About</a>
+        <a href="#" class="nav-link" data-page="gallery">Gallery</a>
+        <a href="#" class="nav-link" data-page="contact">Contact</a>
+      </div>
+      <p>&copy; 2026 Vintage Restaurant. All rights reserved.</p>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
